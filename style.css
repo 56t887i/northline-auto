@@ -64,3 +64,67 @@ body{background:#15191c;color:#f0f1ef}
  .approach-copy{padding:58px 25px 62px}
  .service-card h3{line-height:1.08}
 }
+
+/* FINAL SYSTEM: ALL-DARK GRAPHITE */
+:root{color-scheme:dark;--bg:#101214;--panel:#1a1e21;--paper:#15191c;--ink:#f1f2f0;--muted:#a0a6a7;--accent:#b7a184;--orange:#b7a184;--line:#343a3d}
+html,body{background:#15191c!important;color:#edf0ef!important}
+.topbar{background:#090b0d!important}
+.topbar-inner,.header-inner{width:calc(100% - 72px)!important;max-width:none!important;margin:0 auto!important}
+.header{width:100%!important;background:#101416!important;border:0!important;height:96px!important}
+.header-inner{height:96px!important;display:flex!important;justify-content:space-between!important;gap:40px!important}
+.brand-symbol{border-color:#b7a184!important;color:#b7a184!important}
+.brand-name,.header-cta,.nav{color:#f0f1ef!important}
+.nav{gap:clamp(22px,3vw,54px)!important}
+.nav a:hover,.header-cta:hover{color:#b7a184!important}
+.hero{background:#101416!important}
+.hero-overlay{background:linear-gradient(90deg,rgba(5,7,8,.97),rgba(5,7,8,.82) 48%,rgba(5,7,8,.28))!important}
+.hero h1{line-height:1.04!important;letter-spacing:0!important}
+.hero h1 span{color:#b7a184!important}
+.kicker-line{background:#b7a184!important}
+.intro-strip{background:#202629!important;color:#f0f1ef!important;border-top:1px solid #343a3d;border-bottom:1px solid #343a3d}
+.intro-grid>div{border-color:#41484b!important}
+.section,.projects{background:#15191c!important;color:#edf0ef!important}
+.section h2,.approach h2,.contact-copy h2{line-height:1.12!important;overflow:visible!important}
+.section h2 em{color:#b7a184!important}
+.section-label{color:#9ba3a4!important}
+.section-label>span{color:#b7a184!important}
+.section-intro{color:#aab1b2!important}
+.services-grid{border-color:#3a4144!important}
+.service-card,.service-card:first-child{background:#1b2023!important;border-color:#3a4144!important}
+.service-card:hover{background:#242a2d!important}
+.service-card h3{line-height:1.15!important;letter-spacing:.1px!important;overflow:visible!important}
+.service-card p{color:#aeb5b6!important;line-height:1.65!important}
+.service-top{color:#929b9d!important}
+.service-arrow,.service-card>a b{color:#b7a184!important}
+.service-card>a{border-color:#3a4144!important}
+.approach{background:#101517!important;color:#edf0ef!important}
+.approach-copy{padding-top:74px!important;padding-bottom:70px!important}
+.approach h2 em,.contact-copy h2 em{color:#b7a184!important}
+.promise-list{border-color:#394044!important}
+.promise-list>div{border-color:#394044!important;line-height:1.5!important}
+.promise-list b{color:#b7a184!important}
+.button-orange{background:#b7a184!important;color:#111416!important}
+.button-orange:hover{background:#c9b99f!important}
+.button-outline{border-color:#596164!important;color:#f0f1ef!important}
+.button-outline:hover{border-color:#b7a184!important;background:rgba(183,161,132,.08)!important}
+.button-ghost span,.hero-scroll b,.contact-phone span,.footer-bottom a,.header-cta span{color:#b7a184!important}
+.project{background:#202629!important}
+.project-caption span{color:#d0c0a8!important}
+.review-band{background:#202629!important;color:#f0f1ef!important;border-block:1px solid #343a3d}
+.review-rating>span{color:#b7a184!important}
+.contact-section{background:#101517!important;color:#f0f1ef!important}
+.booking-form{background:#1b2023!important;border:1px solid #343a3d}
+.booking-form label{color:#c0c6c6!important}
+.booking-form input,.booking-form textarea{color:#f0f1ef!important;border-color:#4a5355!important}
+.booking-form input:focus,.booking-form textarea:focus{border-color:#b7a184!important}
+.form-message{color:#d0c0a8!important}
+.footer{background:#090b0d!important}
+.footer-address,.footer-phone{color:#e5e8e7!important}
+.footer-bottom{border-color:#303638!important}
+.footer-phone:hover{color:#b7a184!important}
+.section-top{align-items:flex-end!important;gap:36px!important}
+.section-top>div{min-width:0}
+.section-intro{max-width:420px}
+@media(min-width:761px){.header-inner{padding:0!important}.nav{margin-left:auto!important}.header-cta{margin-left:20px!important}}
+@media(max-width:1000px){.topbar-inner,.header-inner{width:calc(100% - 48px)!important}.nav{gap:18px!important}}
+@media(max-width:760px){.topbar-inner,.header-inner{width:calc(100% - 40px)!important}.header,.header-inner{height:76px!important}.nav{background:#101517!important;border-color:#343a3d!important}.hero h1{line-height:1.06!important;font-size:clamp(58px,13vw,90px)!important}.section h2,.approach h2,.contact-copy h2{line-height:1.1!important}.service-card{min-height:320px!important}.service-card h3{line-height:1.15!important}}

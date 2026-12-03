@@ -128,3 +128,11 @@ html,body{background:#15191c!important;color:#edf0ef!important}
 @media(min-width:761px){.header-inner{padding:0!important}.nav{margin-left:auto!important}.header-cta{margin-left:20px!important}}
 @media(max-width:1000px){.topbar-inner,.header-inner{width:calc(100% - 48px)!important}.nav{gap:18px!important}}
 @media(max-width:760px){.topbar-inner,.header-inner{width:calc(100% - 40px)!important}.header,.header-inner{height:76px!important}.nav{background:#101517!important;border-color:#343a3d!important}.hero h1{line-height:1.06!important;font-size:clamp(58px,13vw,90px)!important}.section h2,.approach h2,.contact-copy h2{line-height:1.1!important}.service-card{min-height:320px!important}.service-card h3{line-height:1.15!important}}
+
+
+/* Project photo accuracy + tighter contact headline */
+.photo-credit{display:block;margin-top:8px;font:600 8px/1.4 Manrope,sans-serif;letter-spacing:.6px;color:#a6adae;opacity:.82}
+.photo-credit:hover{color:#b7a184}
+.contact-copy h2{line-height:.86!important;letter-spacing:-2.5px!important;word-spacing:-3px!important;margin-top:24px!important;margin-bottom:24px!important}
+.contact-copy h2 em{display:block;letter-spacing:-2.5px!important}
+@media(max-width:760px){.contact-copy h2{line-height:.9!important;letter-spacing:-1.8px!important;word-spacing:-2px!important}.contact-copy h2 em{letter-spacing:-1.8px!important}}

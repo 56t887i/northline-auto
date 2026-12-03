@@ -1,79 +1,40 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Northline — современный автосервис. Диагностика, обслуживание и ремонт автомобилей.">
-  <title>NORTHLINE — сервис, которому доверяют</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101214">
+<meta name="description" content="NORTHLINE — техническое обслуживание, диагностика и ремонт автомобилей.">
+<title>NORTHLINE — автомобильный сервис</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
 <body>
-  <div class="topline"><span>МОСКВА · РАБОТАЕМ ЕЖЕДНЕВНО</span><span>ПН—СБ 09:00—21:00</span></div>
-  <header class="header">
-    <a class="brand" href="#top"><span class="brand-mark">N</span><span>NORTHLINE<small>AUTO SERVICE</small></span></a>
-    <button class="menu-toggle" aria-label="Открыть меню">☰</button>
-    <nav class="nav">
-      <a href="#services">Услуги</a><a href="#about">О сервисе</a><a href="#work">Работы</a><a href="#reviews">Отзывы</a>
-    </nav>
-    <a class="header-phone" href="tel:+79990000000">+7 999 000-00-00 <span>↗</span></a>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero-image"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content wrap">
-        <div class="eyebrow"><i></i> АВТОСЕРВИС НОВОГО УРОВНЯ</div>
-        <h1>ТОЧНОСТЬ<br><em>В КАЖДОЙ</em><br>ДЕТАЛИ.</h1>
-        <p>Профессиональное обслуживание и ремонт автомобилей. Работаем честно, объясняем понятно, отвечаем за результат.</p>
-        <div class="hero-actions"><a class="btn btn-accent" href="#booking">Записаться на сервис <b>↗</b></a><a class="text-link" href="#services">Смотреть услуги <span>↓</span></a></div>
-        <div class="hero-stats"><div><strong>12<span>+</span></strong><small>лет опыта</small></div><div><strong>4 800</strong><small>обслуженных авто</small></div><div><strong>4.9<span>/5</span></strong><small>оценка клиентов</small></div></div>
-      </div>
-      <div class="hero-vertical">NORTHLINE AUTO SERVICE — МОСКВА</div>
-    </section>
-
-    <section class="ticker"><div>ДИАГНОСТИКА <b>✳</b> РЕМОНТ <b>✳</b> ОБСЛУЖИВАНИЕ <b>✳</b> ДЕТЕЙЛИНГ <b>✳</b> ДИАГНОСТИКА <b>✳</b> РЕМОНТ <b>✳</b></div></section>
-
-    <section class="section services wrap" id="services">
-      <div class="section-head"><div><div class="eyebrow dark"><i></i> ЧТО МЫ ДЕЛАЕМ</div><h2>СЕРВИС <em>БЕЗ</em><br>КОМПРОМИССОВ.</h2></div><p>От планового ТО до сложного ремонта — всё в одном месте. Подбираем решение под ваш автомобиль и бюджет.</p></div>
-      <div class="service-grid">
-        <article class="service-card"><span class="num">01 / SERVICE</span><div class="service-icon">⌁</div><h3>Техническое<br>обслуживание</h3><p>Замена масла, фильтров, технических жидкостей и расходников.</p><a href="#booking">Подробнее <b>↗</b></a></article>
-        <article class="service-card"><span class="num">02 / DIAGNOSTICS</span><div class="service-icon">⌕</div><h3>Компьютерная<br>диагностика</h3><p>Находим причину неисправности, а не просто сбрасываем ошибки.</p><a href="#booking">Подробнее <b>↗</b></a></article>
-        <article class="service-card"><span class="num">03 / REPAIR</span><div class="service-icon">⚙</div><h3>Ремонт<br>под ключ</h3><p>Подвеска, тормозная система, двигатель и трансмиссия.</p><a href="#booking">Подробнее <b>↗</b></a></article>
-        <article class="service-card"><span class="num">04 / DETAILING</span><div class="service-icon">✧</div><h3>Уход<br>за кузовом</h3><p>Полировка, защитные покрытия и бережная химчистка салона.</p><a href="#booking">Подробнее <b>↗</b></a></article>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <div class="about-photo"></div><div class="about-copy"><div class="eyebrow"><i></i> НАШ ПОДХОД</div><h2>ВАШ АВТОМОБИЛЬ.<br><em>НАША ОТВЕТСТВЕННОСТЬ.</em></h2><p>Мы создали сервис, в котором не нужно разбираться в устройстве автомобиля, чтобы получить качественный ремонт. Перед началом работ согласуем стоимость, после — покажем, что именно было сделано.</p>
-        <ul><li><b>01</b><span>Согласовываем работы до начала ремонта</span></li><li><b>02</b><span>Используем проверенные запчасти и оборудование</span></li><li><b>03</b><span>Даём гарантию на выполненные работы</span></li></ul>
-        <a class="btn btn-outline" href="#booking">Обсудить обслуживание <b>↗</b></a>
-      </div>
-    </section>
-
-    <section class="section work wrap" id="work">
-      <div class="section-head"><div><div class="eyebrow dark"><i></i> НАШИ РАБОТЫ</div><h2>РЕЗУЛЬТАТ, КОТОРЫЙ<br><em>ВИДНО.</em></h2></div><p>Несколько примеров автомобилей, которые побывали в нашем сервисе.</p></div>
-      <div class="work-grid">
-        <div class="work-item large"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85" alt="Автомобиль после обслуживания"><div><span>01 / ТО И ДИАГНОСТИКА</span><b>BMW 5 SERIES</b></div></div>
-        <div class="work-item"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Спортивный автомобиль"><div><span>02 / ПОДВЕСКА</span><b>PORSCHE 911</b></div></div>
-        <div class="work-item"><img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=1000&q=85" alt="Автомобиль в сервисе"><div><span>03 / УХОД ЗА КУЗОВОМ</span><b>PREMIUM DETAIL</b></div></div>
-      </div>
-    </section>
-
-    <section class="quote-band"><div class="wrap quote-inner"><span>«</span><p>Хороший сервис — это когда после визита вы уверены в своём автомобиле.</p><small>NORTHLINE PRINCIPLE / 001</small></div></section>
-
-    <section class="section reviews wrap" id="reviews">
-      <div class="section-head"><div><div class="eyebrow dark"><i></i> НАМ ДОВЕРЯЮТ</div><h2>СЛОВА <em>КЛИЕНТОВ.</em></h2></div><div class="review-score"><strong>4.9</strong><span>★★★★★</span><small>СРЕДНЯЯ ОЦЕНКА</small></div></div>
-      <div class="review-grid"><article><div class="stars">★★★★★</div><p>«Всё объяснили до ремонта, согласовали стоимость. Машину забрал в тот же день, никаких лишних услуг не навязывали».</p><b>Александр М.</b><small>BMW 3 SERIES</small></article><article><div class="stars">★★★★★</div><p>«Наконец-то нашёл сервис, где можно спокойно оставить автомобиль. Отдельное спасибо за подробный фотоотчёт».</p><b>Мария К.</b><small>VOLKSWAGEN TIGUAN</small></article><article><div class="stars">★★★★★</div><p>«Записали на удобное время, быстро нашли проблему. Цена совпала с предварительной оценкой».</p><b>Илья Р.</b><small>SKODA OCTAVIA</small></article></div>
-    </section>
-
-    <section class="booking" id="booking"><div class="wrap booking-inner"><div><div class="eyebrow"><i></i> ОСТАВЬТЕ ЗАЯВКУ</div><h2>ПОРА<br><em>НА СЕРВИС?</em></h2><p>Оставьте контакты — администратор свяжется с вами и подберёт удобное время.</p><div class="booking-contact">ИЛИ ПОЗВОНИТЕ НАМ<br><a href="tel:+79990000000">+7 999 000-00-00 ↗</a></div></div>
-      <form class="booking-form"><label>Ваше имя<input required name="name" placeholder="Как к вам обращаться"></label><label>Номер телефона<input required name="phone" type="tel" placeholder="+7 (___) ___-__-__"></label><label>Автомобиль и услуга<textarea name="message" rows="3" placeholder="Например, Audi A6 — диагностика"></textarea></label><button class="btn btn-accent" type="submit">Отправить заявку <b>↗</b></button><small>Нажимая кнопку, вы соглашаетесь на обработку данных.</small><div class="form-message" aria-live="polite"></div></form>
-    </div></section>
-  </main>
-  <footer class="footer"><div class="wrap footer-main"><a class="brand" href="#top"><span class="brand-mark">N</span><span>NORTHLINE<small>AUTO SERVICE</small></span></a><p>Сервис, которому доверяют.<br>Москва, ул. Примерная, 12</p><div><a href="tel:+79990000000">+7 999 000-00-00</a><small>ПН—СБ 09:00—21:00</small></div></div><div class="wrap footer-bottom"><span>© 2026 NORTHLINE AUTO SERVICE</span><span>ДЕМО-ПРОЕКТ · DIGITAL STUDIO</span><a href="#top">НАВЕРХ ↑</a></div></footer>
-  <script src="script.js"></script>
-</body></html>
+<div class="topbar"><div class="container topbar-inner"><span>МОСКВА · СЕВЕРНЫЙ АВТОСЕРВИС</span><span>ПН—СБ <b>09:00—21:00</b></span></div></div>
+<header class="header"><div class="container header-inner">
+<a class="brand" href="#top" aria-label="NORTHLINE — на главную"><span class="brand-symbol">N<span>↗</span></span><span class="brand-name">NORTHLINE<small>GARAGE / AUTO SERVICE</small></span></a>
+<button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+<nav class="nav" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#approach">Подход</a><a href="#projects">Работы</a><a href="#contacts">Контакты</a></nav>
+<a class="header-cta" href="tel:+79990000000">+7 999 000-00-00 <span>↗</span></a></div></header>
+<main id="top">
+<section class="hero"><div class="hero-photo" role="img" aria-label="Спортивный автомобиль на дороге"></div><div class="hero-overlay"></div><div class="container hero-inner"><div class="hero-copy">
+<div class="kicker"><span class="kicker-line"></span> АВТОСЕРВИС · МОСКВА <span class="kicker-index">01 / 04</span></div>
+<h1>МАШИНА<br>ДОЛЖНА <span>ЕХАТЬ.</span></h1><p class="hero-lead">Точная диагностика. Грамотный ремонт. Никаких работ без вашего согласия.</p>
+<div class="hero-buttons"><a class="button button-orange" href="#contacts">Записаться на сервис <span>↗</span></a><a class="button-ghost" href="#services">Изучить услуги <span>↓</span></a></div></div>
+<div class="hero-bottom"><span>СЕРВИС, КОТОРЫЙ ПОНИМАЕТ ВАШ АВТОМОБИЛЬ</span><span class="hero-scroll">SCROLL TO EXPLORE <b>↓</b></span></div></div><div class="hero-side">NORTHLINE / EST. 2014</div></section>
+<section class="intro-strip"><div class="container intro-grid"><div><strong>12<span>+</span></strong><small>лет опыта</small></div><div><strong>4 800</strong><small>автомобилей обслужено</small></div><div><strong>4.9<span>/5</span></strong><small>средняя оценка</small></div><p>Сильная команда.<br>Честный подход к делу.</p></div></section>
+<section class="section services container" id="services"><div class="section-top"><div><div class="section-label"><span>01</span> ЧЕМ МОЖЕМ ПОМОЧЬ</div><h2>ПОД КАПОТОМ<br><em>ВСЁ ПОД КОНТРОЛЕМ.</em></h2></div><p class="section-intro">От регулярного обслуживания до сложных технических задач. Сначала разбираемся в причине — затем предлагаем решение.</p></div>
+<div class="services-grid">
+<article class="service-card"><div class="service-top"><span>01 / MAINTENANCE</span><span class="service-arrow">↗</span></div><div class="service-icon">⌁</div><h3>ТЕХНИЧЕСКОЕ<br>ОБСЛУЖИВАНИЕ</h3><p>Масло, фильтры, жидкости и регламентные работы по допускам производителя.</p><a href="#contacts">Записаться <b>↗</b></a></article>
+<article class="service-card"><div class="service-top"><span>02 / DIAGNOSTICS</span><span class="service-arrow">↗</span></div><div class="service-icon">⌕</div><h3>КОМПЬЮТЕРНАЯ<br>ДИАГНОСТИКА</h3><p>Проверка электронных систем и поиск реальной причины неисправности.</p><a href="#contacts">Записаться <b>↗</b></a></article>
+<article class="service-card"><div class="service-top"><span>03 / REPAIR</span><span class="service-arrow">↗</span></div><div class="service-icon">⚙</div><h3>РЕМОНТ<br>АГРЕГАТОВ</h3><p>Двигатель, трансмиссия, подвеска и тормозная система — без лишних работ.</p><a href="#contacts">Записаться <b>↗</b></a></article>
+<article class="service-card"><div class="service-top"><span>04 / CARE</span><span class="service-arrow">↗</span></div><div class="service-icon">✳</div><h3>УХОД<br>ЗА АВТОМОБИЛЕМ</h3><p>Полировка кузова, защитные покрытия и глубокая очистка салона.</p><a href="#contacts">Записаться <b>↗</b></a></article></div></section>
+<section class="approach" id="approach"><div class="approach-image"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1400&q=85" alt="Работа механика в автосервисе" loading="lazy"><span class="image-stamp">N / 014<br>WORKSHOP</span></div>
+<div class="approach-copy"><div class="section-label light"><span>02</span> НАШ ПОДХОД</div><h2>НЕ МЕНЯЕМ<br>НАУГАД.<br><em>НАХОДИМ<br>ПРИЧИНУ.</em></h2><p>Мы не предлагаем менять всё подряд. Проверяем автомобиль, показываем проблему и заранее согласовываем стоимость. Вы понимаете, за что платите и что получите в итоге.</p>
+<div class="promise-list"><div><b>01</b><span>Диагностика до начала ремонта</span></div><div><b>02</b><span>Смета и согласование каждой работы</span></div><div><b>03</b><span>Гарантия на выполненные работы</span></div></div><a class="button button-outline" href="#contacts">Обсудить обслуживание <span>↗</span></a></div></section>
+<section class="section projects container" id="projects"><div class="section-top"><div><div class="section-label"><span>03</span> В РАБОТЕ</div><h2>ТЕХНИКА.<br><em>В ХОРОШИХ РУКАХ.</em></h2></div><p class="section-intro">Примеры автомобилей и задач, с которыми работает наша команда.</p></div>
+<div class="project-grid"><article class="project project-main"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1500&q=90" alt="Спортивный Porsche 911" loading="lazy"><div class="project-caption"><span>01 / ТЕХНИЧЕСКОЕ ОБСЛУЖИВАНИЕ</span><h3>PORSCHE 911</h3></div></article>
+<article class="project"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85" alt="Автомобиль BMW" loading="lazy"><div class="project-caption"><span>02 / ДИАГНОСТИКА</span><h3>BMW 5 SERIES</h3></div></article>
+<article class="project"><img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=1000&q=85" alt="Спортивный автомобиль" loading="lazy"><div class="project-caption"><span>03 / ОБСЛУЖИВАНИЕ</span><h3>PERFORMANCE</h3></div></article></div></section>
+<section class="review-band"><div class="container review-inner"><div class="review-rating"><strong>4.9</strong><span>★★★★★</span><small>ОЦЕНКА КЛИЕНТОВ</small></div><div class="review-quote"><div class="section-label light"><span>04</span> ГОВОРЯТ КЛИЕНТЫ</div><blockquote>«Всё объяснили до ремонта, согласовали стоимость. Забрал машину в тот же день — без неприятных сюрпризов».</blockquote><div class="review-author"><b>АЛЕКСАНДР М.</b><span>BMW 3 SERIES</span></div></div></div></section>
+<section class="contact-section" id="contacts"><div class="container contact-grid"><div class="contact-copy"><div class="section-label light"><span>05</span> СЛЕДУЮЩИЙ ШАГ</div><h2>ПОРА<br><em>В ГАРАЖ.</em></h2><p>Расскажите, что случилось с автомобилем. Администратор свяжется с вами и подберёт удобное время.</p><div class="contact-phone-label">ИЛИ ПОЗВОНИТЕ НАМ</div><a class="contact-phone" href="tel:+79990000000">+7 999 000-00-00 <span>↗</span></a><div class="contact-hours">МОСКВА · ПН—СБ / 09:00—21:00</div></div>
+<form class="booking-form"><div class="form-heading">ЗАПИСЬ НА СЕРВИС <span>ОТВЕТИМ В БЛИЖАЙШЕЕ ВРЕМЯ</span></div><label>ВАШЕ ИМЯ<input required name="name" autocomplete="name" placeholder="Как к вам обращаться"></label><label>ТЕЛЕФОН<input required name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"></label><label>АВТОМОБИЛЬ ИЛИ ПРОБЛЕМА<textarea name="message" rows="3" placeholder="Например, Audi A6 — стук в подвеске"></textarea></label><button class="button button-orange" type="submit">Отправить заявку <span>↗</span></button><small>Демо-форма: данные не отправляются на сервер.</small><div class="form-message" aria-live="polite"></div></form></div></section>
+</main>
+<footer class="footer"><div class="container footer-main"><a class="brand" href="#top"><span class="brand-symbol">N<span>↗</span></span><span class="brand-name">NORTHLINE<small>GARAGE / AUTO SERVICE</small></span></a><div class="footer-address">МОСКВА, УЛ. ПРИМЕРНАЯ, 12<br><span>ПН—СБ · 09:00—21:00</span></div><a class="footer-phone" href="tel:+79990000000">+7 999 000-00-00 ↗</a></div><div class="container footer-bottom"><span>© 2026 NORTHLINE AUTO SERVICE</span><span>ДЕМО-ПРОЕКТ · DIGITAL STUDIO</span><a href="#top">НАВЕРХ ↑</a></div></footer>
+<script src="script.js"></script></body></html>

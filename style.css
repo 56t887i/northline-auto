@@ -135,3 +135,9 @@ html,body{background:#15191c!important;color:#edf0ef!important}
 .contact-copy h2{font-size:clamp(64px,7.8vw,104px)!important;line-height:.84!important;letter-spacing:-.055em!important;word-spacing:-.12em!important;margin:24px 0 24px!important;}
 .contact-copy h2 em{display:block!important;font-style:normal!important;letter-spacing:-.055em!important;word-spacing:-.12em!important;margin-top:-.015em!important;}
 @media(max-width:760px){.contact-copy h2{font-size:clamp(68px,17vw,88px)!important;line-height:.88!important;letter-spacing:-.045em!important;word-spacing:-.1em!important}.contact-copy h2 em{letter-spacing:-.045em!important;word-spacing:-.1em!important}}
+
+
+/* Section 05 headline: tighten only the vertical line spacing */
+.contact-copy h2{line-height:.78!important;letter-spacing:0!important;word-spacing:normal!important}
+.contact-copy h2 em{letter-spacing:0!important;word-spacing:normal!important;margin-top:0!important}
+@media(max-width:760px){.contact-copy h2{line-height:.82!important;letter-spacing:0!important;word-spacing:normal!important}.contact-copy h2 em{letter-spacing:0!important;word-spacing:normal!important}}
